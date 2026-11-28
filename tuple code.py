@@ -17,6 +17,12 @@ print(Y)
 x=list(Y)
 x.pop(5)
 Y=tuple(x)
+# Unpack tuple
+fruits = ("apple", "banana", "cherry")
+(green,yellow,red)=fruits
+print(green)
+
+
 
 
 
