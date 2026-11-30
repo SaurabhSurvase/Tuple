@@ -22,6 +22,15 @@ fruits = ("apple", "banana", "cherry")
 (green,yellow,red)=fruits
 print(green)
 
+fruits = ("apple", "banana", "cherry",'apple','ber', 'Gauva','strawberry','orange','lime')
+(  green, yellow , *red)=fruits
+print(red)=['cherry', 'apple', 'ber', 'Gauva', 'strawberry', 'orange', 'lime']
+
+
+(*green,yellow,red)=fruits
+print(yellow)-orange
+print(red)-lime
+print(green)-['apple', 'banana', 'cherry', 'apple', 'ber', 'Gauva', 'strawberry']
 
 
 
